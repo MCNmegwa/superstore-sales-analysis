@@ -193,6 +193,7 @@ superstore-sales-dashboard/
 ├── Super_Store_Data.xlsx              # Interactive Excel dashboard
 ├── Super_Store_Data_Dashboard.png     # Dashboard preview image
 └── README.md                          # Project documentation
+└── LICENSE                            # MIT License
 ```
 
 ## 💡 How to Use
