@@ -343,7 +343,7 @@ This project demonstrates proficiency in:
 
 **Miracle Nmegwa**
 
-- GitHub: [@MCNmegwa](https://github.com/MCNmegwa)
+- GitHub: [@miracle-nmegwa](https://github.com/miracle-nmegwa)
 - LinkedIn: [Miracle Nmegwa](https://linkedin.com/in/miracle-nmegwa)
 - Email: nmegwamiracle@gmail.com
 
